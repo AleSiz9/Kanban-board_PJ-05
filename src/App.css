@@ -1,0 +1,51 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    border: none;
+    font-family: Roboto, sans-serif;
+}
+
+a,
+label,
+button,
+select,
+option {
+    cursor: pointer;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+a,
+a:link,
+a:visited {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+ul,
+ul li {
+    list-style: none;
+}
+
+body {
+    background: #0079BF;
+    font-family: Roboto;
+    height: 100%;
+}
+
+html {
+    height: 100%;
+}
+
+.wrappe-box {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
